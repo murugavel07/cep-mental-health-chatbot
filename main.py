@@ -16,6 +16,8 @@ from pydantic import BaseModel, Field
 
 load_dotenv()
 
+PORT = int(os.getenv("PORT", "8000"))
+
 # Initialize LLM via OpenRouter
 llm = ChatOpenAI(
     model=os.getenv("MODEL_NAME", "openai/gpt-4o-mini"),
