@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langchain-openai
+langchain-core
+langsmith
+tiktoken
+gradio>=6
+python-dotenv
+typing-extensions
