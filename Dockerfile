@@ -15,4 +15,4 @@ COPY .env .env
 ENV PORT=8001
 EXPOSE $PORT
 
-CMD ["python", "-m", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "$PORT"]
+CMD python -m uvicorn main:app --host 0.0.0.0 --port $PORT
